@@ -6,7 +6,7 @@ export default function Header({ }: HeaderProps) {
     return (
         <div className="header">
             {/* <img src="/vite.svg" className="logo" alt="Vite logo" /> */}
-            <h1 className="header__title">`</h1>
+            <h1 className="header__title">Parent Partner Pro</h1>
 
             {/* Navbar Here */}
             <nav className="header__nav">

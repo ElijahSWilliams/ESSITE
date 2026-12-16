@@ -7,9 +7,8 @@
 }
 
 .about-introduction {
-    display: grid;
-    grid-template-columns: minmax(0, 635px) 300px;
-    gap: 120px;
+    display: flex;
+    justify-content: space-around;
     align-items: start;
     max-width: 1140px;
     margin: 0 auto;
@@ -18,9 +17,8 @@
 .about-placeholder {
     width: 300px;
     height: 350px;
-    margin-top: 165px;
+    
     border-radius: 8px;
-    padding-left: 90px;
     object-fit: cover;
 }
 
@@ -30,15 +28,14 @@
     align-content: center;
     max-width: 220px;
     height:34px;
-    margin-top: 165px;
-    margin-left: 145px;
+   
     border-radius: 8px;
     font-size: 20px;
 }
 
 .about-subtitle {
     font-size: 50px;
-    margin-left: 125px;
+    /* margin-left: 125px; */
 }
 
 .about-description {

@@ -10,8 +10,8 @@
     display: flex;
     justify-content: space-around;
     align-items: start;
-    max-width: 1140px;
-    margin: 0 auto;
+    max-width: 1700px;
+    margin: clamp(60px, 12vh, 160px) auto 0;
 }
 
 .about-placeholder {
@@ -47,7 +47,7 @@
 
 .about-achievements {
     margin-left: 125px;
-   margin-top: 250px;
+   margin-top: 200px;
 } 
 
 

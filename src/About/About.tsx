@@ -10,7 +10,7 @@ export default function About(props: AboutProps) {
         <div className="about-copy">
           <h1 className="about-title">About me</h1>
           <p className="about-subtitle">Jhonna Ithier</p>
-          <p className="about-description">My name is Jhonna Ithier. IEP Field Guide makes school plans easier to understand, with plain-language explanations, helpful examples, and questions families can bring to the team.</p>
+          <p className="about-description">My name is Jhonna Ithier. IEP Field Guide makes school plans easier to understand, with plain-language explanations, helpful examples, and questions families can bring to the team. Here is some info about me: </p>
         </div>
         <img
           className="about-placeholder"
@@ -20,9 +20,9 @@ export default function About(props: AboutProps) {
       </div>
 
       <section className="about-achievements">
-  <h2>Experience &amp; Achievements</h2>
+{/*   <h2>Experience &amp; Achievements</h2>
   <p>Highlights from Jhonna’s education and professional journey.</p>
-
+ */}
   <ul className="achievements-list">
     <li>
       <h3>Education &amp; Certification</h3>

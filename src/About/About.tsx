@@ -1,5 +1,5 @@
 import './About.css'
-
+import itherImage from "../assets/ithier-image.png";
 type AboutProps = {
 };
 
@@ -15,8 +15,8 @@ export default function About(props: AboutProps) {
         <a className="about-button" href="#services" aria-label="View services">
           <img
             className="about-placeholder"
-            src="/placeholder.svg"
-            alt=""
+            src={itherImage}
+            alt="Jhonna Ithier"
           />
         </a>
       </div>

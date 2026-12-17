@@ -12,11 +12,13 @@ export default function About(props: AboutProps) {
           <p className="about-subtitle">Jhonna Ithier</p>
           <p className="about-description">My name is Jhonna Ithier. IEP Field Guide makes school plans easier to understand, with plain-language explanations, helpful examples, and questions families can bring to the team. Here is some info about me: </p>
         </div>
-        <img
-          className="about-placeholder"
-          src="/placeholder.svg"
-          alt="Placeholder image"
-        />
+        <a className="about-button" href="#services" aria-label="View services">
+          <img
+            className="about-placeholder"
+            src="/placeholder.svg"
+            alt=""
+          />
+        </a>
       </div>
 
       <section className="about-achievements">

@@ -2,7 +2,7 @@
     box-sizing: border-box;
     min-height: 100vh;
     min-height: 100svh;
-    background-color: #AC7F5E;
+    background-color: #e4daff;
     padding: 20px;
 }
 
@@ -23,7 +23,7 @@
 }
 
 .about-title {
-    background-color: #E4DAFF;
+    background-color: #f7f2eb;
     text-align: center;
     align-content: center;
     max-width: 220px;
@@ -31,6 +31,13 @@
    
     border-radius: 8px;
     font-size: 20px;
+}
+
+.about-button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 2px 6px;
 }
 
 .about-subtitle {

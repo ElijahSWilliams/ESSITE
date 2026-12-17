@@ -20,9 +20,7 @@ export default function About(props: AboutProps) {
       </div>
 
       <section className="about-achievements">
-{/*   <h2>Experience &amp; Achievements</h2>
-  <p>Highlights from Jhonna’s education and professional journey.</p>
- */}
+
   <ul className="achievements-list">
     <li>
       <h3>Education &amp; Certification</h3>

@@ -1,0 +1,9 @@
+.footer {
+    padding: 24px;
+    background-color: #e4daff;
+    text-align: left;
+}
+
+.footer p {
+    margin: 0;
+}

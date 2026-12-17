@@ -1,0 +1,56 @@
+.services {
+    display: flex;
+    align-items: center;
+    padding: clamp(40px, 6vw, 96px) 8vw;
+    background-color: #e4daff;
+}
+
+.services-content {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.services-title {
+    margin: 0 0 16px;
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
+}
+
+.services-description,
+.services-card p {
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.services-description {
+    max-width: 650px;
+    margin: 0 0 32px;
+}
+
+.services-cards {
+    display: flex;
+    gap: 20px;
+}
+
+.services-card {
+    flex: 1;
+    min-width: 0;
+    padding: 24px;
+    border-radius: 8px;
+    background-color: #f7f2eb;
+}
+
+.services-card h3 {
+    margin: 0 0 8px;
+    font-size: 24px;
+}
+
+.services-card p {
+    margin: 0;
+}
+
+@media (max-width: 800px) {
+    .services-cards {
+        flex-direction: column;
+    }
+}

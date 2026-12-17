@@ -60,10 +60,14 @@
 }
 
 .achievements-list {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    display: flex;
     gap: 40px;
     margin-top: 24px;
+}
+
+.achievements-list > li {
+    flex: 1;
+    min-width: 0;
 }
 
 

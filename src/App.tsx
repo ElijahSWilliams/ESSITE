@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import Header from './Header/Header'
 import About from './About/About'
+import IEP from './IEP/IEP';
 import './App.css'
 
 function App() {
@@ -10,6 +11,7 @@ function App() {
       <div className="App">
         <Header></Header>
         <About></About>
+        <IEP></IEP>
       </div>
     </>
   )

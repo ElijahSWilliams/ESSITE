@@ -5,7 +5,7 @@ type AboutProps = {
 
 export default function About(props: AboutProps) {
   return (
-    <div className="about"> 
+    <div className="about" id="about"> 
       <div className="about-introduction">
         <div className="about-copy">
           <h1 className="about-title">About me</h1>

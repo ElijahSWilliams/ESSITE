@@ -1,5 +1,26 @@
 # React + TypeScript + Vite
 
+## Contact form
+
+The contact form sends messages through EmailJS directly from the browser.
+
+1. Create an EmailJS account (preferably owned by the recipient) and connect an
+   email service.
+2. Create an email template that sends to the recipient's fixed email address.
+   Include `{{name}}`, `{{email}}`, and `{{message}}` in the template, and set
+   the reply-to address to `{{email}}`.
+3. Copy `.env.example` to `.env.local` and fill in the EmailJS service ID,
+   template ID, and public key from the EmailJS dashboard. Restart the Vite
+   server after changing these values. For deployment, configure the same
+   variables in the hosting provider's build environment and rebuild.
+4. Send a test message and verify it arrives and that replies go to the
+   submitter.
+
+Vite exposes these values in the browser; use only the EmailJS public key,
+never a private key or email password. Configure EmailJS's available origin
+restrictions, rate limiting, and spam protection before deploying. Avoid
+submitting sensitive personal information through this form.
+
 ## Backend
 
 The backend has its own npm package with Express installed. To install its

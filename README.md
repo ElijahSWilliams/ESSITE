@@ -1,5 +1,11 @@
 # React + TypeScript + Vite
 
+## Backend
+
+The backend has its own npm package with Express installed. To install its
+dependencies, run `npm install` in the `backend` directory. No server has been
+configured yet.
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
